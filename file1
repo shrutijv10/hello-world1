@@ -1,3 +1,6 @@
-hi
-hi2this line is added for merge conflict
+<<<<<<< HEAD
 Line from master branch
+=======
+>>>>>>> master
+Line from feature branch
+>>>>>>> feature_branch
